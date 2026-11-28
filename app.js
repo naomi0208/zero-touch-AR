@@ -68,27 +68,27 @@ function entidad(tag, attrs, parent) {
 
 function modelo(parent, i, ar) {
     const escalasAR = [
-        0.08,   // Mouse
-        0.025,  // Teclado
-        0.20    // Laptop
+        0.1,   // Mouse
+        0.04,  // Teclado
+        0.3    // Laptop
     ];
 
     const escalas3D = [
-        0.13,
-        0.035,
-        0.30
+        0.15,
+        0.045,
+        0.35
     ];
 
     const rotacionesAR = [
         '65 0 0',
         '65 0 0',
-        '30 0 0'
+        '0 -90 -35'
     ];
 
     const rotaciones3D = [
-        '20 0 0',
-        '20 0 0',
-        '20 0 0'
+        '30 0 0',
+        '40 0 0',
+        '0 -90 -20'
     ];
 
     const s = ar ? escalasAR[i] : escalas3D[i];
