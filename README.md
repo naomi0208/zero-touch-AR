@@ -106,6 +106,44 @@ Para utilizar el prototipo, imprime las siguientes tarjetas o muéstralas desde 
 
 ![Tarjeta Laptop](assets/markers/tarjeta_laptop.png)
 
+## Documentación
+
+- [Pruebas funcionales](docs/pruebas.md)
+- [Arquitectura del prototipo](docs/diagrams/arquitectura.png)
+- [Flujo de funcionamiento](docs/diagrams/flujo_funcionamiento.png)
+
+## Evidencias del funcionamiento
+
+### Pantalla principal
+
+![Inicio](docs/screenshots/01_pantalla_inicio.png)
+
+### Mouse en realidad aumentada
+
+![Mouse AR](docs/screenshots/02_mouse_ar.png)
+
+### Interacción con el mouse
+
+![Información](docs/screenshots/03_mouse_informacion.png)
+
+### Alerta de stock bajo
+
+![Stock bajo](docs/screenshots/05_teclado_stock_bajo.png)
+
+### Laptop en realidad aumentada
+
+![Laptop AR](docs/screenshots/06_laptop_ar.png)
+
+### Vista 3D sin cámara
+
+![Vista 3D](docs/screenshots/08_vista_3d.png)
+
+## Video de demostración
+
+[![Demostración Zero-Touch AR](docs/screenshots/01_pantalla_inicio.png)](https://youtube.com/shorts/sGZtEMsRMeU)
+
+Haz clic en la imagen para visualizar la demostración del prototipo de realidad aumentada.
+
 ## 9. Referencias tecnológicas
 
 - MindAR: https://github.com/hiukim/mind-ar-js
