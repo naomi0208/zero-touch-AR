@@ -1,22 +1,114 @@
-# Zero-Touch AR — TA5
-Prototipo estático con MindAR 1.2.5 y A-Frame 1.5.0. Incluye tres modelos GLB originales simplificados y tarjetas PNG de ejemplo; datos ficticios. No requiere npm ni backend.
+# Zero-Touch AR
 
-## Ejecutar
-1. Descomprime el ZIP. Abre la carpeta zero-touch-ar en VS Code.
-2. Instala Live Server y abre index.html con Open with Live Server (o ejecuta `python -m http.server 8000` y visita http://localhost:8000).
-3. Pulsa Vista 3D sin cámara para probar los modelos, selección, giro y panel.
-4. Para AR, abre https://hiukim.github.io/mind-ar-js-doc/tools/compile y selecciona las tarjetas de assets/markers en orden: tarjeta_mouse.png, tarjeta_teclado.png, tarjeta_laptop.png. Verifica el orden mostrado, pulsa Start y descarga el resultado como assets/targets.mind. Este archivo binario NO está incluido: debe compilarse con MindAR. No renombres un PNG a .mind.
-5. Imprime las tarjetas o muéstralas en otra pantalla. Pulsa Iniciar cámara AR, concede permisos y apunta a una tarjeta. Toca el modelo para ver los datos. Gíralo con el botón.
-6. Para celular publica la carpeta completa en GitHub Pages (HTTPS), incluyendo targets.mind. Las bibliotecas se cargan desde CDN y requieren Internet. Recarga para cambiar de modo.
+## Catálogo interactivo de productos tecnológicos mediante realidad aumentada
 
-## Personalización
-Sustituye los GLB en assets/models manteniendo sus nombres. Ajusta position, rotation y scale en modelo() de app.js si cambias modelos. Modifica productos en app.js para cambiar datos. Si cambias tarjetas, recompila targets.mind. La vista sin cámara es una escena 3D, no una demostración AR.
+Prototipo web desarrollado para la Tarea Académica 5 (TA5) del curso Herramientas de Desarrollo Profesional TIC.
 
-## Referencias
-- https://github.com/hiukim/mind-ar-js
-- https://hiukim.github.io/mind-ar-js-doc/examples/basic/
-- https://hiukim.github.io/mind-ar-js-doc/examples/interative
-- https://aframe.io/
+## 1. Descripción del proyecto
 
-## Verificación pendiente
-Comprobar seguimiento, tamaño, orientación y toque en el celular real. No se ha probado la cámara ni compilado las tarjetas en este entorno. Los modelos son geométricos simplificados generados para este proyecto; pueden sustituirse por los de la tarea 3 con licencia adecuada.
+Zero-Touch AR es un prototipo de realidad aumentada que permite visualizar productos tecnológicos en tres dimensiones mediante el reconocimiento de tarjetas físicas utilizando la cámara de un dispositivo móvil.
+
+El usuario puede interactuar con los objetos virtuales para consultar información relacionada con el inventario, como el nombre del producto, código, precio, stock disponible y estado de reposición.
+
+La propuesta se encuentra relacionada con el Sistema de Inventario Autónomo Zero-Touch, complementando conceptualmente su módulo de catálogo de productos y control de existencias.
+
+## 2. Objetivo
+
+Demostrar la aplicación de tecnologías de realidad aumentada en la gestión de inventarios mediante un catálogo interactivo que facilite la visualización de productos tecnológicos y la consulta de su disponibilidad.
+
+## 3. Funcionalidades
+
+- Acceso a la cámara mediante el navegador web.
+- Reconocimiento de tarjetas físicas mediante seguimiento de imágenes.
+- Visualización de modelos tridimensionales.
+- Interacción con objetos virtuales.
+- Rotación de modelos 3D.
+- Consulta de información de productos.
+- Visualización del precio y stock disponible.
+- Identificación de productos con stock bajo.
+- Modo de visualización 3D sin cámara.
+- Interfaz adaptable a dispositivos móviles.
+
+## 4. Tecnologías utilizadas
+
+| Tecnología | Propósito |
+|---|---|
+| MindAR | Reconocimiento y seguimiento de imágenes en realidad aumentada. |
+| A-Frame | Visualización e interacción con objetos tridimensionales. |
+| HTML5 | Estructura de la aplicación web. |
+| CSS3 | Diseño de la interfaz gráfica. |
+| JavaScript | Gestión de eventos y lógica del prototipo. |
+| GLB | Formato de los modelos tridimensionales. |
+| GitHub Pages | Alojamiento y publicación de la aplicación web. |
+
+## 5. Estructura del proyecto
+
+- index.html: estructura principal de la aplicación.
+- styles.css: estilos de la interfaz gráfica.
+- app.js: lógica de funcionamiento e interacción.
+- assets/targets.mind: archivo compilado de imágenes de referencia.
+- assets/models/: modelos tridimensionales de los productos.
+- assets/markers/: tarjetas utilizadas para el reconocimiento.
+- README.md: documentación del proyecto.
+
+## 6. Funcionamiento del prototipo
+
+1. El usuario accede a la aplicación web.
+2. Selecciona el modo de realidad aumentada.
+3. Autoriza el acceso a la cámara.
+4. Apunta hacia una tarjeta del catálogo.
+5. MindAR reconoce la imagen de referencia.
+6. A-Frame representa el modelo tridimensional correspondiente.
+7. El usuario interactúa con el objeto virtual.
+8. La aplicación muestra la información de inventario del producto.
+
+## 7. Demostración en línea
+
+Acceder al prototipo mediante el siguiente enlace:
+
+https://naomi0208.github.io/zero-touch-AR/
+
+## 8. Instrucciones de uso
+
+### Realidad aumentada
+
+1. Abrir la aplicación desde un navegador compatible.
+2. Seleccionar la opción Iniciar cámara AR.
+3. Permitir el acceso a la cámara.
+4. Imprimir o mostrar las tarjetas disponibles en assets/markers/.
+5. Apuntar la cámara hacia una de las tarjetas.
+6. Tocar el modelo tridimensional para consultar su información.
+
+### Visualización 3D sin cámara
+
+Seleccionar la opción Vista 3D sin cámara para explorar los modelos e interactuar con ellos sin utilizar tarjetas físicas.
+
+### Ejecución local
+
+1. Descargar o clonar el repositorio.
+2. Abrir el proyecto en Visual Studio Code.
+3. Instalar la extensión Live Server.
+4. Ejecutar index.html mediante Live Server.
+
+## Tarjetas de realidad aumentada
+
+Para utilizar el prototipo, imprime las siguientes tarjetas o muéstralas desde otro dispositivo.
+
+### Mouse inalámbrico
+
+![Tarjeta Mouse](assets/markers/tarjeta_mouse.png)
+
+### Teclado mecánico
+
+![Tarjeta Teclado](assets/markers/tarjeta_teclado.png)
+
+### Laptop
+
+![Tarjeta Laptop](assets/markers/tarjeta_laptop.png)
+
+## 9. Referencias tecnológicas
+
+- MindAR: https://github.com/hiukim/mind-ar-js
+- Documentación MindAR: https://hiukim.github.io/mind-ar-js-doc/
+- A-Frame: https://aframe.io/
+- GitHub Pages: https://pages.github.com/
