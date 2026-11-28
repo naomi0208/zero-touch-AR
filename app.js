@@ -82,7 +82,7 @@ function modelo(parent, i, ar) {
     const rotacionesAR = [
         '65 0 0',
         '65 0 0',
-        '65 0 -90'
+        '30 0 0'
     ];
 
     const rotaciones3D = [
